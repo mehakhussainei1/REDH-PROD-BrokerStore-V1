@@ -1,0 +1,74 @@
+{
+    "name": "BrokerStore",
+    "fantasyName": "Broker Store Front",
+    "vendor": "ei1",
+    "type": "extension",
+    "target": "SCA,SCS",
+    "target_version": {
+        "SCA": ">=20.2.0",
+        "SCS": ">=20.2.0"
+    },
+    "version": "1.0.0",
+    "description": "Custom extension for broker store front",
+    "templates": {
+        "application": {
+            "shopping": {
+                "files": [
+                    "Modules/ReefHealth/Templates/brokerstore_standard_page.tpl",
+                    "Modules/ReefHealth/Templates/brokerstore_reefhealth_main.tpl"
+                ]
+            },
+            "checkout": {
+                "files": [
+                    "Modules/ReefHealth/Templates/brokerstore_standard_page.tpl",
+                    "Modules/ReefHealth/Templates/brokerstore_reefhealth_main.tpl"
+                ]
+            },
+            "myaccount": {
+                "files": [
+                    "Modules/ReefHealth/Templates/brokerstore_standard_page.tpl",
+                    "Modules/ReefHealth/Templates/brokerstore_reefhealth_main.tpl"
+                ]
+            }
+        }
+    },
+    "javascript": {
+        "entry_points": {
+            "shopping": "Modules/ReefHealth/JavaScript/BrokerStore.ei1.ReefHealth.Main.js",
+            "checkout": "Modules/ReefHealth/JavaScript/BrokerStore.ei1.ReefHealth.Main.js",
+            "myaccount": "Modules/ReefHealth/JavaScript/BrokerStore.ei1.ReefHealth.Main.js"
+        },
+        "application": {
+            "shopping": {
+                "files": [
+                    "Modules/ReefHealth/JavaScript/BrokerStore.ei1.ReefHealth.Main.View.js",
+                    "Modules/ReefHealth/JavaScript/BrokerStore.ei1.ReefHealth.Main.js",
+                    "Modules/ReefHealth/JavaScript/BrokerStore.ei1.ReefHealth.Model.js",
+                    "Modules/ReefHealth/JavaScript/BrokerStore.ei1.StandardPage.View.js"
+                ]
+            },
+            "checkout": {
+                "files": [
+                    "Modules/ReefHealth/JavaScript/BrokerStore.ei1.ReefHealth.Main.View.js",
+                    "Modules/ReefHealth/JavaScript/BrokerStore.ei1.ReefHealth.Main.js",
+                    "Modules/ReefHealth/JavaScript/BrokerStore.ei1.ReefHealth.Model.js",
+                    "Modules/ReefHealth/JavaScript/BrokerStore.ei1.StandardPage.View.js"
+                ]
+            },
+            "myaccount": {
+                "files": [
+                    "Modules/ReefHealth/JavaScript/BrokerStore.ei1.ReefHealth.Main.View.js",
+                    "Modules/ReefHealth/JavaScript/BrokerStore.ei1.ReefHealth.Main.js",
+                    "Modules/ReefHealth/JavaScript/BrokerStore.ei1.ReefHealth.Model.js",
+                    "Modules/ReefHealth/JavaScript/BrokerStore.ei1.StandardPage.View.js"
+                ]
+            }
+        }
+    },
+    "suitescript2": {
+        "files": [
+            "Modules/ReefHealth/SuiteScript2/BrokerStore.ei1.ReefHealth.Service.ss",
+            "Modules/ReefHealth/SuiteScript2/BrokerStore.ei1.ReefHealth.Model.js"
+        ]
+    }
+}
